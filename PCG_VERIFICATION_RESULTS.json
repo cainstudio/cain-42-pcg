@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.pcg.verification.v1",
+ "command": "python3 -I verify_pcg_offline.py <bundle>",
+ "exit": 0,
+ "output": "367/367 checks passed\n"
+}
